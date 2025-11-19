@@ -1,0 +1,15 @@
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\bin\Debug\net8.0\MVC-Project.exe
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\bin\Debug\net8.0\MVC-Project.deps.json
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\bin\Debug\net8.0\MVC-Project.runtimeconfig.json
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\bin\Debug\net8.0\MVC-Project.dll
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\bin\Debug\net8.0\MVC-Project.pdb
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.AssemblyInfoInputs.cache
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.AssemblyInfo.cs
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.csproj.CoreCompileInputs.cache
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.sourcelink.json
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.dll
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\refint\MVC-Project.dll
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.pdb
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\MVC-Project.genruntimeconfig.cache
+C:\Users\gabri\Desktop\МВС\MVC-Project\MVC-Project\obj\Debug\net8.0\ref\MVC-Project.dll
